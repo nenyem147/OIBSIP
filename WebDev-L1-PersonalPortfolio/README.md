@@ -8,6 +8,7 @@ Tech Stack
 HTML5
 CSS3
 Google Fonts (Inter)
+Javascript
 
 Features
 Personal introduction and professional profile
